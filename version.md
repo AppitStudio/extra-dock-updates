@@ -1,18 +1,22 @@
-VERSION: 4.4.20
+VERSION: 4.4.24
 DETAILS:
 
-new: Show Windows Separately: Right-click an app on your dock (or open Manager › Items) and turn on "Show Windows Separately". Each open window of that app gets its own dock item right after the app, up to 10 windows, including windows on other desktops. Click one to bring that exact window to the front, and minimized windows show dimmed. It's off by default, works per app, and also works for app icons in a Live Dock widget
-new: Close Window from the dock: A window item's right-click menu has Close Window. The app still asks you to save unsaved changes, so nothing is ever force-closed
-new: Search in Settings: A search field at the top of the Settings sidebar finds any setting by name or description. Pick a result and Settings jumps straight to it and highlights it. Dock settings open the Manager on that dock
-new: Docks go back to normal when a Focus ends: ExtraDock's Focus filter can show or hide docks when a macOS Focus turns on. Now you can also have those docks put back the way they were when the Focus ends. Docks you showed or hid yourself during the Focus stay as you set them. Turn it on in Settings › Behavior › Focus with "Restore Docks When Focus Ends" (off by default). The "Open Focus Settings…" button there takes you straight to where you add the ExtraDock Focus filter. Needs macOS 13 or later
-new: Liquid Glass tones: Liquid Glass now comes in Clear, Light, Dark and Automatic. Dark is a new deeper look, and Automatic follows your Mac's Light or Dark appearance as it changes. New docks start on Automatic, and your existing docks keep exactly the look they have today (Frosted is now called Light)
-new: Bluetooth Battery shows charging: A device that's charging shows a green bolt, and its tooltip says "Charging"
-new: Drag files onto a running app: Hold a dragged file over a running app's icon for a moment and the app comes to the front, just like the macOS Dock, so you can drop straight into its windows
-improved: Faster Settings: Switching pages and opening search results is instant, and changing a setting or dragging a slider stays smooth
-improved: TamaDocky uses almost no CPU: Your pet animates just as before, but now rests while the dock is covered, the screen is locked or the display sleeps
-improved: Fewer small pauses: Launching or quitting apps, switching to ExtraDock, or opening the Talk Integration page no longer makes ExtraDock pause for a moment
-improved: Trash updates right away, even for iCloud Drive: After you empty the Trash, the Trash widget updates within a few seconds, also for files deleted from iCloud Drive or other cloud folders, with no new permission prompts
-bug fix: Reserve Dock Space leaves a window you're dragging alone: With "Active on Drag" off, a window you held with the mouse could jump away from the pointer, for example while dragging it to another screen. ExtraDock now waits until you let go
-bug fix: Settings and the Manager open on the desktop you're using: Opening them from a dock on another desktop no longer switches you back to the desktop where they were first opened. The same goes for About and the Trash browser
-bug fix: Each copy of an app gets its own Live Dock icon: Apps that run more than one copy of themselves (like Wormhole's Remote Window) used to share one icon and one menu. Each now has its own
-bug fix: Shift-click stays on your desktop: When an app's window is on a desktop you can't see, Shift-clicking its icon used to switch you to that desktop. Shift-click now stays put and plays a short beep instead, since macOS doesn't let ExtraDock bring that window over. A normal click still takes you to the window
+new: Touch Mode: Using ExtraDock on a touch screen? Turn on Touch Mode for 36 pt icons, no magnification and taps that work anywhere in an icon's slot. Tap a running app to see its windows, touch and hold for its menu, and tap the screen edge to bring back an auto-hidden dock
+new: Running indicator styles: Pick a Dot, Line, Glow or no indicator for running apps, give the frontmost app its own style, and choose a custom indicator color per dock
+new: Open folders on hover: A folder's browser opens while the pointer rests on it
+new: Subfolders menu: Right-click a pinned folder and choose Subfolders to jump into any folder inside it
+new: Shortcut widget: Run a shortcut from Apple's Shortcuts app right from your dock
+new: A window's own icon: With Show Windows Separately on, you can give one window its own icon on the dock
+new: Reorder stacks: Reorder app stack items with Move Up and Move Down or by dragging, and reorder the folders in a Folder Stack
+improved: Easier-to-see running indicators: Glow is a soft halo in the indicator's own color, stronger and wider on a light dock, and Automatic Dots and Lines get a faint halo that keeps them visible on light and dark docks. On a solid dock, Automatic matches the dock's own brightness
+improved: Docks step aside in Mission Control: Docks at the top of the screen no longer cover the desktops bar
+improved: Docks that fit: A dock longer than its screen edge shrinks its icons to fit
+improved: Clearer license window: The window shown when your license doesn't cover this version explains it plainly, with support links
+improved: VoiceOver: VoiceOver reads the Remove and Reveal in Finder buttons in stack settings
+bug fix: Every desktop: Docks show on every desktop again, not only Desktop 1
+bug fix: Other desktops: Clicking an app on the dock switches to its window on another desktop
+bug fix: Windows stop jumping: Auto-hide docks never reserve screen space, so windows no longer jump up when the dock appears
+bug fix: Touch screens: A tap on a dock works even when the pointer is somewhere else
+bug fix: Closed windows: Previews and the window list no longer show a window you already closed
+bug fix: AI app approvals: After an expired or declined request, trying again asks again, and Allow Once lasts five minutes from your click
+bug fix: Folder opener: The folder browser and the "Clicking a folder" setting name the app you chose to open folders with

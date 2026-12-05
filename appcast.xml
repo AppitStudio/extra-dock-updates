@@ -3,6 +3,56 @@
     <channel>
         <title>ExtraDock</title>
         <item>
+            <title>4.4.24</title>
+            <pubDate>Sat, 05 Dec 2026 21:36:24 +0200</pubDate>
+            <sparkle:version>44240</sparkle:version>
+            <sparkle:shortVersionString>4.4.24</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.4</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/extra-dock-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+                <h2>ExtraDock 4.4.24 - Touch Mode, Running Indicators &amp; Folders on Hover! 👆✨</h2>
+
+                <h3>🆕 What's New</h3>
+                <ul>
+                    <li><strong>Touch Mode:</strong> Using ExtraDock on a touch screen? Turn on Touch Mode for 36 pt icons, no magnification and taps that work anywhere in an icon's slot. Tap a running app to see its windows, touch and hold for its menu, and tap the screen edge to bring back an auto-hidden dock!</li>
+                    <li><strong>Running indicator styles:</strong> Pick a Dot, Line, Glow or no indicator for running apps, give the frontmost app its own style, and choose a custom indicator color per dock!</li>
+                    <li><strong>Open folders on hover:</strong> A folder's browser opens while the pointer rests on it!</li>
+                    <li><strong>Subfolders menu:</strong> Right-click a pinned folder and choose Subfolders to jump into any folder inside it!</li>
+                    <li><strong>Shortcut widget:</strong> Run a shortcut from Apple's Shortcuts app right from your dock!</li>
+                    <li><strong>A window's own icon:</strong> With Show Windows Separately on, you can give one window its own icon on the dock!</li>
+                    <li><strong>Reorder stacks:</strong> Reorder app stack items with Move Up and Move Down or by dragging, and reorder the folders in a Folder Stack!</li>
+                </ul>
+
+                <h3>✨ Improvements</h3>
+                <ul>
+                    <li><strong>Easier-to-see running indicators:</strong> Glow is a soft halo in the indicator's own color, stronger and wider on a light dock, and Automatic Dots and Lines get a faint halo that keeps them visible on light and dark docks. On a solid dock, Automatic matches the dock's own brightness!</li>
+                    <li><strong>Docks step aside in Mission Control:</strong> Docks at the top of the screen no longer cover the desktops bar!</li>
+                    <li><strong>Docks that fit:</strong> A dock longer than its screen edge shrinks its icons to fit!</li>
+                    <li><strong>Clearer license window:</strong> The window shown when your license doesn't cover this version explains it plainly, with support links!</li>
+                    <li><strong>VoiceOver:</strong> VoiceOver reads the Remove and Reveal in Finder buttons in stack settings!</li>
+                </ul>
+
+                <h3>🐛 Bug Fixes</h3>
+                <ul>
+                    <li><strong>Every desktop:</strong> Docks show on every desktop again, not only Desktop 1!</li>
+                    <li><strong>Other desktops:</strong> Clicking an app on the dock switches to its window on another desktop!</li>
+                    <li><strong>Windows stop jumping:</strong> Auto-hide docks never reserve screen space, so windows no longer jump up when the dock appears!</li>
+                    <li><strong>Touch screens:</strong> A tap on a dock works even when the pointer is somewhere else!</li>
+                    <li><strong>Closed windows:</strong> Previews and the window list no longer show a window you already closed!</li>
+                    <li><strong>AI app approvals:</strong> After an expired or declined request, trying again asks again, and Allow Once lasts five minutes from your click!</li>
+                    <li><strong>Folder opener:</strong> The folder browser and the "Clicking a folder" setting name the app you chose to open folders with!</li>
+                </ul>
+
+                <h3>🚀 What's Next?</h3>
+                <p>We're always working on making ExtraDock more powerful and intuitive! More features and improvements are on the way based on your feedback!</p>
+
+                <p style="margin-top: 20px;"><em>Thank you for being part of the ExtraDock community! Your feedback drives every improvement we make.</em></p>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/extra-dock-updates/releases/download/v4.4.24/extraDock.dmg" length="22548127" type="application/octet-stream" sparkle:edSignature="0Xok0NpCJpQwESioDPAh9cB1ZNzrASlPxGZoU+vcXQakNaV03S7i/JrSYiQ/6TVaOqPHz/vNlAKf0P+b1AkhAA=="/>
+        </item>
+        <item>
             <title>4.4.20</title>
             <pubDate>Thu, 26 Nov 2026 11:38:42 +0200</pubDate>
             <sparkle:version>44200</sparkle:version>
